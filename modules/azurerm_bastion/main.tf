@@ -20,5 +20,3 @@ resource "azurerm_bastion_host" "abh" {
     public_ip_address_id = data.azurerm_public_ip.pip.id
   }
 }
-
-""
