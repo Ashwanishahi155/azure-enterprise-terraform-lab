@@ -169,4 +169,4 @@ Feel free to open an issue or submit a Pull Request.
 
 ---
 
-Made with ❤️ by DevOps Insiders
+
